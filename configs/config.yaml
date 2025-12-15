@@ -1,0 +1,22 @@
+# LLM Configuration
+# Supported providers: openai, deepseek, gemini
+llm:
+  provider: deepseek  # Options: openai, deepseek, gemini
+  model: deepseek-chat  # Model name (e.g., gpt-4, deepseek-chat, gemini-pro)
+  temperature: 0
+  timeout: 30
+  max_retries: 3
+
+  # provider: openai
+  # model: gpt-5-mini
+  # temperature: 0
+  # timeout: 30
+  # max_retries: 3
+
+  # provider: gemini
+  # model: gemini-flash-2.5
+  # temperature: 0
+  # timeout: 30
+  # max_retries: 3
+
+
